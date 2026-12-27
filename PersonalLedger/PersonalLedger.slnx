@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="PersonalLedger/PersonalLedger.vcxproj" Id="1438772a-a955-4680-9eca-77d489111a6a" />
+</Solution>
