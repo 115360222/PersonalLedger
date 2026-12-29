@@ -18,12 +18,24 @@
     <ClInclude Include="analytics.h">
       <Filter>include</Filter>
     </ClInclude>
+    <ClInclude Include="ledger.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="ui.h">
+      <Filter>include</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="main.c">
       <Filter>source</Filter>
     </ClCompile>
     <ClCompile Include="analytics.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="ledger.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="ui.c">
       <Filter>source</Filter>
     </ClCompile>
   </ItemGroup>

@@ -1,7 +1,4 @@
-﻿  analytics.c
-C:\Users\VIP\Desktop\NTUT\115-1_ProgrammingCourse\PersonalLedger\PersonalLedger\PersonalLedger\analytics.h(5,10): error C1083: 無法開啟包含檔案: 'ledger.h': No such file or directory
-  (編譯來源檔案 'analytics.c')
-  
-  main.c
-C:\Users\VIP\Desktop\NTUT\115-1_ProgrammingCourse\PersonalLedger\PersonalLedger\PersonalLedger\main.c(4,10): error C1083: 無法開啟包含檔案: 'ledger.h': No such file or directory
+﻿  ledger.c
+  ui.c
   正在產生程式碼...
+  PersonalLedger.vcxproj -> C:\Users\USER\Desktop\PersonalLedger\PersonalLedger\x64\Debug\PersonalLedger.exe
